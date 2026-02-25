@@ -1,54 +1,17 @@
-# tugas_pab1# Shopping Cart App (Flutter)
+# tugas_1pab
 
-## Deskripsi Aplikasi
-Shopping Cart App adalah aplikasi mobile berbasis **Flutter** yang mensimulasikan proses belanja sederhana.  
-Aplikasi ini menampilkan daftar produk, memungkinkan pengguna menambahkan produk ke keranjang, serta menghitung total harga secara otomatis menggunakan state management.
+A new Flutter project.
 
-Aplikasi ini dibuat sebagai latihan penerapan:
-- Flutter Widget
-- State Management menggunakan Provider
-- Struktur project Flutter yang rapi dan terpisah berdasarkan fungsi
+## Getting Started
 
----
+This project is a starting point for a Flutter application.
 
-## Fitur Aplikasi
-- Menampilkan daftar produk
-- Menambahkan produk ke dalam keranjang
-- Menghapus produk dari keranjang
-- Menampilkan jumlah item dalam keranjang
-- Menghitung total harga belanja secara otomatis
-- State aplikasi terkelola dengan `ChangeNotifier`
+A few resources to get you started if this is your first Flutter project:
 
----
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-## Widget & Teknologi yang Digunakan
-- **MaterialApp**
-- **Scaffold**
-- **AppBar**
-- **ListView**
-- **ListTile**
-- **IconButton**
-- **Text**
-- **Provider (ChangeNotifierProvider)**
-- **StatelessWidget**
-- **State Management (Provider)**
-
----
-
----
-
-## Penjelasan Singkat Kode Utama
-- `main.dart`  
-  Berfungsi sebagai entry point aplikasi dan melakukan inisialisasi `ChangeNotifierProvider`.
-
-- `CartModel`  
-  Mengelola data keranjang belanja seperti daftar item dan total harga menggunakan `ChangeNotifier`.
-
-- `ProductListPage`  
-  Menampilkan daftar produk dan berinteraksi langsung dengan `CartModel` melalui Provider.
-
----
-
-## Author
-Nama: Muh Haikal Adis Yafiq 
-Nim : 2409116035
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
